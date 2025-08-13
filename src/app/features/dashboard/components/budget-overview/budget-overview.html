@@ -1,0 +1,34 @@
+<section *ngIf="loading">
+  <p>Caricamento budget...</p>
+</section>
+
+<section *ngIf="error">
+  <p style="color: crimson">Errore: {{ error }}</p>
+</section>
+
+<section *ngIf="budgetOverview as b">
+  <div>
+    <h3>Budget</h3>
+    <p>{{ b.totalBudget | currency : b.currency }}</p>
+  </div>
+  <div>
+    <h3>Speso</h3>
+    <p>{{ b.totalSpent | currency : b.currency }}</p>
+  </div>
+  <div>
+    <h3>Rimanente</h3>
+    <p>{{ b.remaining | currency : b.currency }}</p>
+  </div>
+  <div>
+    <small>
+      {{ b.spentPercentage }}% speso · {{ b.remainingPercentage }}% rimanente
+      <span *ngIf="b.isOverBudget">(Over budget)</span>
+    </small>
+  </div>
+
+  <!-- TODO: sostituire con grafica/UI definitiva -->
+</section>
+
+<section *ngIf="!loading && !error && !budgetOverview">
+  <p>Nessun dato disponibile.</p>
+</section>

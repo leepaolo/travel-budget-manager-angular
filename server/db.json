@@ -1,0 +1,105 @@
+{
+  "trips": [
+    {
+      "id": 1,
+      "destination": "Kyoto",
+      "country": "Japan",
+      "startDate": "2025-09-10",
+      "endDate": "2025-09-20",
+      "status": "planned",
+      "baseCurrency": "EUR",
+      "totalBudget": 2500
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Voli", "icon": "flight_takeoff", "color": "#3B82F6" },
+    { "id": 2, "name": "Alloggio", "icon": "hotel", "color": "#10B981" },
+    { "id": 3, "name": "Cibo", "icon": "restaurant", "color": "#F59E0B" }
+  ],
+  "budgets": [
+    { "id": 1, "tripId": 1, "categoryId": 1, "amount": 900, "currency": "EUR" },
+    { "id": 2, "tripId": 1, "categoryId": 2, "amount": 800, "currency": "EUR" },
+    { "id": 3, "tripId": 1, "categoryId": 3, "amount": 400, "currency": "EUR" }
+  ],
+  "expenses": [
+    {
+      "id": 101,
+      "tripId": 1,
+      "description": "Prenotazione Ryokan",
+      "amount": 150,
+      "currency": "EUR",
+      "categoryId": 2,
+      "location": "Kyoto",
+      "createdAt": "2025-08-01T10:00:00Z"
+    },
+    {
+      "id": 102,
+      "tripId": 1,
+      "description": "Cena Ramen",
+      "amount": 12,
+      "currency": "EUR",
+      "categoryId": 3,
+      "location": "Kyoto",
+      "createdAt": "2025-08-01T18:30:00Z"
+    },
+    {
+      "id": 103,
+      "tripId": 1,
+      "description": "Biglietti A/R",
+      "amount": 850,
+      "currency": "EUR",
+      "categoryId": 1,
+      "location": "Roma → Osaka",
+      "createdAt": "2025-07-20T12:00:00Z"
+    },
+    {
+      "id": 104,
+      "tripId": 1,
+      "description": "Deposito Ryokan",
+      "amount": 50,
+      "currency": "EUR",
+      "categoryId": 2,
+      "location": "Kyoto",
+      "createdAt": "2025-07-25T09:00:00Z"
+    },
+    {
+      "id": 105,
+      "tripId": 1,
+      "description": "Spesa supermercato",
+      "amount": 108,
+      "currency": "EUR",
+      "categoryId": 3,
+      "location": "Kyoto",
+      "createdAt": "2025-09-11T17:45:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 7,
+      "firstName": "Paolo",
+      "lastName": "Angelini",
+      "email": "paolo@example.com",
+      "avatarUrl": "https://example.com/avatar.png",
+      "preferredCurrency": "EUR",
+      "currentTripId": 1
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "type": "budget_alert",
+      "title": "Attenzione al budget!",
+      "message": "Hai speso l’80% del budget voli.",
+      "isRead": false,
+      "createdAt": "2025-08-01T09:00:00Z"
+    },
+    {
+      "id": "n2",
+      "type": "trip_update",
+      "title": "Check-in disponibile",
+      "message": "Il check-in per il volo è ora disponibile.",
+      "isRead": true,
+      "createdAt": "2025-08-01T07:15:00Z"
+    }
+  ]
+}
